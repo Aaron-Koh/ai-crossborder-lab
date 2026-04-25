@@ -1,0 +1,80 @@
+<svg width="1280" height="420" viewBox="0 0 1280 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">AI Cross-Border Lab</title>
+  <desc id="desc">A technology-inspired banner for a practical AI lab focused on cross-border e-commerce workflows.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B0F19"/>
+      <stop offset="0.45" stop-color="#101923"/>
+      <stop offset="1" stop-color="#16151C"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="170" y1="80" x2="1110" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00E5FF"/>
+      <stop offset="0.48" stop-color="#7CFFB2"/>
+      <stop offset="1" stop-color="#FF4FD8"/>
+    </linearGradient>
+    <linearGradient id="soft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="14" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.15 0 0 0 0 0.92 0 0 0 0 1 0 0 0 0.55 0"/>
+      <feBlend in="SourceGraphic" mode="screen"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="420" rx="28" fill="url(#bg)"/>
+  <path d="M0 330 C210 260 260 360 440 292 C610 228 690 120 900 158 C1068 188 1148 92 1280 118 V420 H0 V330Z" fill="url(#accent)" opacity="0.11"/>
+  <path d="M616 326 L716 268 L820 292 L930 202 L1048 226 L1174 124 L1230 150" stroke="url(#accent)" stroke-width="2.5" opacity="0.72" filter="url(#glow)"/>
+  <path d="M616 326 L716 268 L820 292 L930 202 L1048 226 L1174 124 L1230 150" stroke="#FFFFFF" stroke-width="0.8" opacity="0.42"/>
+
+  <g opacity="0.18">
+    <path d="M84 74 H1196" stroke="#FFFFFF" stroke-width="1"/>
+    <path d="M84 146 H1196" stroke="#FFFFFF" stroke-width="1"/>
+    <path d="M84 218 H1196" stroke="#FFFFFF" stroke-width="1"/>
+    <path d="M84 290 H1196" stroke="#FFFFFF" stroke-width="1"/>
+    <path d="M180 44 V376" stroke="#FFFFFF" stroke-width="1"/>
+    <path d="M340 44 V376" stroke="#FFFFFF" stroke-width="1"/>
+    <path d="M500 44 V376" stroke="#FFFFFF" stroke-width="1"/>
+    <path d="M660 44 V376" stroke="#FFFFFF" stroke-width="1"/>
+    <path d="M820 44 V376" stroke="#FFFFFF" stroke-width="1"/>
+    <path d="M980 44 V376" stroke="#FFFFFF" stroke-width="1"/>
+    <path d="M1140 44 V376" stroke="#FFFFFF" stroke-width="1"/>
+  </g>
+
+  <g>
+    <circle cx="716" cy="268" r="7" fill="#00E5FF"/>
+    <circle cx="930" cy="202" r="7" fill="#7CFFB2"/>
+    <circle cx="1048" cy="226" r="5" fill="#FFFFFF" opacity="0.86"/>
+    <circle cx="1174" cy="124" r="7" fill="#FF4FD8"/>
+  </g>
+
+  <g transform="translate(84 56)">
+    <rect x="0" y="0" width="166" height="34" rx="17" fill="url(#soft)" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <text x="22" y="23" fill="#DCE8F2" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="600" letter-spacing="1.8">LIVING INDEX</text>
+  </g>
+
+  <g transform="translate(84 151)">
+    <text fill="#FFFFFF" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="58" font-weight="800" letter-spacing="0">
+      <tspan x="0" y="0">AI Cross-Border Lab</tspan>
+    </text>
+    <text fill="#B8C7D9" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="22" font-weight="500" letter-spacing="0">
+      <tspan x="0" y="48">Practical AI systems for cross-border e-commerce workflows.</tspan>
+    </text>
+  </g>
+
+  <g transform="translate(84 288)">
+    <rect x="0" y="0" width="108" height="36" rx="18" fill="#00E5FF" fill-opacity="0.12" stroke="#00E5FF" stroke-opacity="0.44"/>
+    <text x="25" y="24" fill="#DDFBFF" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700">Skills</text>
+    <rect x="126" y="0" width="110" height="36" rx="18" fill="#7CFFB2" fill-opacity="0.12" stroke="#7CFFB2" stroke-opacity="0.44"/>
+    <text x="151" y="24" fill="#E5FFF0" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700">Agents</text>
+    <rect x="254" y="0" width="154" height="36" rx="18" fill="#FF4FD8" fill-opacity="0.12" stroke="#FF4FD8" stroke-opacity="0.44"/>
+    <text x="282" y="24" fill="#FFE5F8" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700">Workflows</text>
+  </g>
+
+  <g transform="translate(935 258)" opacity="0.88">
+    <rect x="0" y="0" width="246" height="76" rx="18" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.18"/>
+    <text x="24" y="31" fill="#DCE8F2" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="600">FOCUS</text>
+    <text x="24" y="56" fill="#FFFFFF" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="700">AI x E-Commerce Ops</text>
+  </g>
+</svg>
